@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body, html{ 
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+
+body::before{
+  content: "";   /* Necessário para exibir o pseudo-elemento */
+  position: fixed;  /* Fixa a camada na tela inteira, mesmo com scroll */
+  top: 0;          /* Alinha no topo da tela */
+  left: 0;         /* Alinha à esquerda da tela */
+  width: 100%;      /* Largura total da tela */
+  height: 100%;      /* Altura total da tela */
+  background: url('./img/ABR.png') center -175px / cover no-repeat;
+  filter: brightness(80%) blur(3px); /* Escurece e aplica blur na imagem */
+  z-index: -1;   /* Mantém a camada de fundo atrás do conteúdo */
+
+}
+
+
+
+
+
+
+
+body{
+    background: url('./img/ABR.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center -175px;
+    
+    
+}
+
+ul{
+    display: flex;
+    justify-content: flex-end;
+    gap: 65px;
+    list-style-type: none;
+    padding: 0px 20px;
+    margin-right: 70px;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: -5px;
+    
+   
+
+}
+
+nav li{
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  
+}
+
+nav{
+  background-color: rgb(21, 39, 54);
+  padding: 20px 50px;
+  overflow: hidden;
+   
+}
+
+header p {
+  font-size: 17px;
+  margin-top: 50px;
+  max-width: 550px;      /* Limita a largura do bloco de texto */
+  font-size: 18px;       /* Fonte menor */
+  line-height: 1.5;      /* Espaço entre as linhas */
+  color: white;          /* Cor do texto (para fundo escuro) */
+  margin-left: 70px;     /* Empurra da esquerda */
+  margin-top: 0px;
+}
+
+h1 {
+  color: white;
+  margin-left: 70px;
+  
+}
+
+.texto {
+  margin-top: 100px;
+  
+}
+
+.Nome {
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  display: flex; 
+  position: relative;
+  text-align: left;
+  top: 15px;
+  margin-left: 25px;
+  
+
+}
+
+.caixa-texto {
+   display: inline-block;
+  padding: 85px 275px;
+  background-color: #ffffff33;
+  border-radius: 40px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: -150px;
+  margin-left: -10px;
+  
+  
+
+  }
+
+  .topicos {
+    color: white;
+    margin-left: 70px;
+    margin-top: 80px;
+     font-family: 'Montserrat', sans-serif;
+    
+  }
+
+li.hover{
+  cursor: pointer;
+}
+
